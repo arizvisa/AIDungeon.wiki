@@ -6,3 +6,4 @@ Welcome to the AIDungeon wiki!
 * [https://chooseyourstory.com](https://chooseyourstory.com/)
 * [https://infinite-story.com/](https://infinite-story.com/)
 * [https://chooseyourstory.com/Member/?Username=EndMaster](https://chooseyourstory.com/Member/?Username=EndMaster)
+* [https://www.gwern.net/GPT-3#the-database-prompt](https://www.gwern.net/GPT-3#the-database-prompt)
